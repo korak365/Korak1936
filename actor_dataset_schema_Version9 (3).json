@@ -1,0 +1,29 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": ["jobTitle", "company", "salaryText"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "jobTitle": {
+                        "label": "Job Title",
+                        "format": "text"
+                    },
+                    "company": {
+                        "label": "Company",
+                        "format": "text"
+                    },
+                    "salaryText": {
+                        "label": "Salary (raw)",
+                        "format": "text"
+                    }
+                }
+            }
+        }
+    }
+}
